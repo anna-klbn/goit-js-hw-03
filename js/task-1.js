@@ -13,4 +13,4 @@ const keys = Object.keys(user);
 for (const key of keys) {
     const value = user[key];
     console.log(`${key}: ${value}`);
-}
+};

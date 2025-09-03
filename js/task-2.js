@@ -1,6 +1,6 @@
-const countProps = function (obj) {   
+const countProps = function (obj) {
     return Object.keys(obj).length;
-}
+};
 
 console.log(countProps({})); // 0
 
