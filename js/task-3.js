@@ -1,8 +1,8 @@
 const findBestEmployee = function (employees) {
 
-    let values = Object.values(employees);
-    let bestEmployee = Math.max(...values);
-    let keys = Object.keys(employees);
+    const values = Object.values(employees);
+    const bestEmployee = Math.max(...values);
+    const keys = Object.keys(employees);
     for (const key of keys) {
     
         if (employees[key] === bestEmployee) {
@@ -12,6 +12,10 @@ const findBestEmployee = function (employees) {
    
 };
 
+
+/*
+ * Викличи функції для перевірки працездатності твоєї реалізації.
+ */
 console.log(
   findBestEmployee({
     ann: 29,

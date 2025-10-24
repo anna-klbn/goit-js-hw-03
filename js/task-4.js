@@ -1,7 +1,6 @@
 const countTotalSalary = function (employees) {
     
     const values = Object.values(employees);
-    console.log(values);
     let total = 0;
     for (const value of values) {
         total += value;
